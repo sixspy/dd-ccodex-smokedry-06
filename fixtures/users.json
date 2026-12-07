@@ -1,0 +1,16 @@
+[
+  {
+    "username": "smoke01",
+    "password": "smoke01",
+    "display_name": "焦樟",
+    "role_name": "当班熏工",
+    "home_room": "DH-1"
+  },
+  {
+    "username": "smoke02",
+    "password": "smoke02",
+    "display_name": "柏盐",
+    "role_name": "风味抽检",
+    "home_room": "XH-2"
+  }
+]

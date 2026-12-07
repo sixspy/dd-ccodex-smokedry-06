@@ -1,0 +1,5 @@
+[
+  {"room_code": "DH-1", "slot_code": "DH-DEHU-1", "holder_run": "R-2401", "held_until": "2026-04-11T18:00:00"},
+  {"room_code": "XH-2", "slot_code": "XH-DEHU-1", "holder_run": null, "held_until": null},
+  {"room_code": "BW-3", "slot_code": "BW-DEHU-1", "holder_run": null, "held_until": null}
+]

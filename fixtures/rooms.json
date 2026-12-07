@@ -1,0 +1,38 @@
+[
+  {
+    "code": "DH-1",
+    "name": "东厢樟木房",
+    "wood": "樟木",
+    "door_latched": 1,
+    "vent_position": "闭合",
+    "ash_cleared": 0,
+    "probe_drift_pct": 0.4,
+    "rows_n": 4,
+    "cols_n": 6,
+    "rated_kg": 18.0
+  },
+  {
+    "code": "XH-2",
+    "name": "西厢果木房",
+    "wood": "果木",
+    "door_latched": 1,
+    "vent_position": "半开",
+    "ash_cleared": 1,
+    "probe_drift_pct": 2.8,
+    "rows_n": 4,
+    "cols_n": 6,
+    "rated_kg": 18.0
+  },
+  {
+    "code": "BW-3",
+    "name": "北墙冷熏房",
+    "wood": "橡木",
+    "door_latched": 0,
+    "vent_position": "闭合",
+    "ash_cleared": 1,
+    "probe_drift_pct": 0.6,
+    "rows_n": 3,
+    "cols_n": 5,
+    "rated_kg": 18.0
+  }
+]

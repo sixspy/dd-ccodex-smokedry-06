@@ -1,0 +1,18 @@
+[
+  {"run_code": "R-2401", "rod_no": "R1C1", "blank_lot": "坯-A", "origin_room": "DH-1", "species": "腊肉", "wet_kg": 12.5, "pieces": 8, "hung_at": "2026-04-11T05:20:00"},
+  {"run_code": "R-2401", "rod_no": "R1C2", "blank_lot": "坯-B", "origin_room": "DH-1", "species": "腊肉", "wet_kg": 11.0, "pieces": 7, "hung_at": "2026-04-11T05:22:00"},
+  {"run_code": "R-2401", "rod_no": "R1C4", "blank_lot": "坯-E", "origin_room": "DH-1", "species": "腊肉", "wet_kg": 9.4, "pieces": 6, "hung_at": "2026-04-11T05:24:00"},
+  {"run_code": "R-2401", "rod_no": "R2C1", "blank_lot": "坯-C", "origin_room": "XH-2", "species": "腊肉", "wet_kg": 10.2, "pieces": 6, "hung_at": "2026-04-11T05:30:00"},
+  {"run_code": "R-2401", "rod_no": "R2C4", "blank_lot": "坯-F", "origin_room": "DH-1", "species": "腊肉", "wet_kg": 12.0, "pieces": 8, "hung_at": "2026-04-11T05:32:00"},
+  {"run_code": "R-2401", "rod_no": "R2C5", "blank_lot": "坯-G", "origin_room": "DH-1", "species": "腊肉", "wet_kg": 8.6, "pieces": 5, "hung_at": "2026-04-11T05:34:00"},
+  {"run_code": "R-2401", "rod_no": "R3C1", "blank_lot": "坯-H", "origin_room": "DH-1", "species": "腊肉", "wet_kg": 13.4, "pieces": 9, "hung_at": "2026-04-11T05:40:00"},
+  {"run_code": "R-2401", "rod_no": "R3C5", "blank_lot": "坯-I", "origin_room": "DH-1", "species": "腊肉", "wet_kg": 7.8, "pieces": 5, "hung_at": "2026-04-11T05:42:00"},
+  {"run_code": "R-2401", "rod_no": "R4C1", "blank_lot": "坯-J", "origin_room": "DH-1", "species": "腊肉", "wet_kg": 11.6, "pieces": 7, "hung_at": "2026-04-11T05:50:00"},
+  {"run_code": "R-2401", "rod_no": "R4C2", "blank_lot": "坯-K", "origin_room": "DH-1", "species": "腊肉", "wet_kg": 10.8, "pieces": 7, "hung_at": "2026-04-11T05:52:00"},
+  {"run_code": "R-2401", "rod_no": "R4C6", "blank_lot": "坯-D", "origin_room": "DH-1", "species": "腊肉", "wet_kg": 13.0, "pieces": 9, "hung_at": "2026-04-11T05:55:00"},
+  {"run_code": "R-2402", "rod_no": "R2C2", "blank_lot": "鱼坯-1", "origin_room": "XH-2", "species": "熏鱼", "wet_kg": 8.5, "pieces": 20, "hung_at": "2026-04-11T07:30:00"},
+  {"run_code": "R-2402", "rod_no": "R3C3", "blank_lot": "鱼坯-2", "origin_room": "XH-2", "species": "熏鱼", "wet_kg": 7.2, "pieces": 16, "hung_at": "2026-04-11T07:36:00"},
+  {"run_code": "R-2398", "rod_no": "R1C3", "blank_lot": "干坯-1", "origin_room": "BW-3", "species": "豆干", "wet_kg": 6.0, "pieces": 40, "hung_at": "2026-04-11T01:20:00"},
+  {"run_code": "R-2398", "rod_no": "R2C2", "blank_lot": "干坯-2", "origin_room": "BW-3", "species": "豆干", "wet_kg": 5.5, "pieces": 36, "hung_at": "2026-04-11T01:24:00"},
+  {"run_code": "R-2400", "rod_no": "R2C3", "blank_lot": "肋-1", "origin_room": "DH-1", "species": "腊肉", "wet_kg": 14.0, "pieces": 10, "hung_at": "2026-04-10T05:00:00"}
+]

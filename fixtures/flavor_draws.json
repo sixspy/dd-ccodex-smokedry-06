@@ -1,0 +1,67 @@
+[
+  {
+    "run_code": "R-2401",
+    "rod_no": "R1C1",
+    "sample_code": "F-2401-1",
+    "drawn_at": "2026-04-11T09:00:00",
+    "returned_at": "2026-04-11T11:00:00",
+    "aroma": 8.2,
+    "color_score": 7.6,
+    "salt": 6.4,
+    "smoke_note": 8.0,
+    "verdict": "待判定",
+    "outbound_score": null
+  },
+  {
+    "run_code": "R-2401",
+    "rod_no": "R2C1",
+    "sample_code": "F-2401-2",
+    "drawn_at": "2026-04-11T09:20:00",
+    "returned_at": null,
+    "aroma": null,
+    "color_score": null,
+    "salt": null,
+    "smoke_note": null,
+    "verdict": "待回样",
+    "outbound_score": null
+  },
+  {
+    "run_code": "R-2402",
+    "rod_no": "R2C2",
+    "sample_code": "F-2402-1",
+    "drawn_at": "2026-04-11T10:00:00",
+    "returned_at": "2026-04-11T12:00:00",
+    "aroma": 6.1,
+    "color_score": 6.8,
+    "salt": 5.5,
+    "smoke_note": 7.2,
+    "verdict": "待判定",
+    "outbound_score": null
+  },
+  {
+    "run_code": "R-2398",
+    "rod_no": "R1C3",
+    "sample_code": "F-2398-1",
+    "drawn_at": "2026-04-11T03:00:00",
+    "returned_at": "2026-04-11T04:10:00",
+    "aroma": 5.4,
+    "color_score": 6.0,
+    "salt": 4.8,
+    "smoke_note": 5.2,
+    "verdict": "已回样",
+    "outbound_score": null
+  },
+  {
+    "run_code": "R-2400",
+    "rod_no": "R2C3",
+    "sample_code": "F-2400-1",
+    "drawn_at": "2026-04-10T14:00:00",
+    "returned_at": "2026-04-10T15:30:00",
+    "aroma": 8.8,
+    "color_score": 8.4,
+    "salt": 7.1,
+    "smoke_note": 8.6,
+    "verdict": "已回样",
+    "outbound_score": 8.4
+  }
+]

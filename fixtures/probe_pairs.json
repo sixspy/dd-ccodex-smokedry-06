@@ -1,0 +1,5 @@
+[
+  {"run_code": "R-2402", "offset_minutes": 0, "density": 8.4, "humidity": 77.6},
+  {"run_code": "R-2402", "offset_minutes": 40, "density": 12.4, "humidity": 71.2},
+  {"run_code": "R-2402", "offset_minutes": 80, "density": 14.6, "humidity": 66.5}
+]
