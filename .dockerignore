@@ -1,7 +1,11 @@
-__pycache__
-.pytest_cache
-.git
-.venv
-venv
-data
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+**/.git/
+**/node_modules/
+frontend/node_modules/
 *.sqlite
+*.sqlite3
+data/
+.venv/
+venv/

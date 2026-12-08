@@ -49,6 +49,7 @@ class DualHangIn(BaseModel):
     wet_kg: float
     pieces: int = 1
     species: str = "腊肉"
+    route: str | None = None
 
 
 class ChoiceIn(BaseModel):
@@ -128,6 +129,7 @@ def dual_hang(body: DualHangIn, user: dict = Depends(user_dep)):
         body.wet_kg,
         body.pieces,
         body.species,
+        body.route,
         operator=user["display_name"],
     )
 

@@ -82,6 +82,22 @@ CREATE TABLE IF NOT EXISTS rod_hangs (
   hung_at TEXT NOT NULL
 );
 
+CREATE TABLE IF NOT EXISTS rod_claims (
+  id INTEGER PRIMARY KEY,
+  run_code TEXT NOT NULL REFERENCES kiln_runs(run_code),
+  rod_no TEXT NOT NULL,
+  blank_lot TEXT NOT NULL,
+  claim_route TEXT NOT NULL,
+  claimed_at TEXT NOT NULL,
+  UNIQUE (run_code, rod_no)
+);
+
+CREATE TABLE IF NOT EXISTS claim_route_picks (
+  scope TEXT PRIMARY KEY,
+  route TEXT NOT NULL,
+  chosen_at TEXT NOT NULL
+);
+
 CREATE TABLE IF NOT EXISTS curve_points (
   id INTEGER PRIMARY KEY,
   run_code TEXT NOT NULL REFERENCES kiln_runs(run_code),

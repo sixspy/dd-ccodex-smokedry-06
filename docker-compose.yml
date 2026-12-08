@@ -14,12 +14,12 @@ services:
           "CMD",
           "python",
           "-c",
-          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:14116/api/smoke/health')",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:14111/api/smoke/health')",
         ]
-      interval: 30s
-      timeout: 5s
-      retries: 3
-      start_period: 10s
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 15s
 
 volumes:
   smokedry-data:

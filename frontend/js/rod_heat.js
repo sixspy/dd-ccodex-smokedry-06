@@ -73,6 +73,10 @@ export const RodHeat = {
         <span v-for="item in shadow" :key="item.blank_lot">{{ item.blank_lot }} {{ item.reason }}</span>
       </p>
       <PendingStrip :actions="actions" @cut="(cut, extra) => $emit('cut', cut, extra)" />
+      <p class="shadow-line">
+        抢挂口径：一根杆只留一批生坯；甲路占杆与挂坯同笔，乙路草案先进影子匣再升正。
+        当日路线选定后不混用，后到的一袋整笔撤销。
+      </p>
     </section>
     <p v-else class="wait">正在铺挂杆</p>
   `,
